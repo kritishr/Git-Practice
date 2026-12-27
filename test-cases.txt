@@ -1,0 +1,7 @@
+Project: Sajilo Bazzar
+
+Test Case 1: Verify Login Functionality
+Expected Result: User should log in successfully.
+
+Test Case 2: Verify Registration Functionality
+Expected Result: User should register successfully.
