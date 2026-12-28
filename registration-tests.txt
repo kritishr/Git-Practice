@@ -15,3 +15,6 @@ Expected: System should prevent duplicate registration.
 
 TC05: Verify registration with weak password.
 Expected: Password validation message should appear.
+
+TC06: Verify password and confirm password mismatch.
+Expected: System should display a password mismatch error.
