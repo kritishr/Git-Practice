@@ -1,0 +1,22 @@
+
+name: QA Test Workflow
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  qa-check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Display QA workflow message
+        run: echo "GitHub Actions QA workflow is running successfully!"
+
+      - name: Check test case file
+        run: test -f test-cases.txt && echo "Test case file found!"
