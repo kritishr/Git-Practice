@@ -1,0 +1,8 @@
+Project: Sajilo Bazzar
+
+Bug ID: SBQA-001
+Module: Login
+Bug Title: Login accepts invalid credentials
+Severity: High
+Priority: High
+Status: Open

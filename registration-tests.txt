@@ -1,0 +1,20 @@
+Project: Sajilo Bazzar
+Module: Registration
+
+TC01: Verify registration with valid details.
+Expected: Account should be created successfully.
+
+TC02: Verify registration with empty fields.
+Expected: Validation messages should appear.
+
+TC03: Verify registration with invalid email.
+Expected: Invalid email message should appear.
+
+TC04: Verify registration with duplicate email.
+Expected: System should prevent duplicate registration.
+
+TC05: Verify registration with weak password.
+Expected: Password validation message should appear.
+
+TC06: Verify password and confirm password mismatch.
+Expected: System should display a password mismatch error.
